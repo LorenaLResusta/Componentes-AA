@@ -1,0 +1,780 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "Interpretar el problema",
+   "a": "1-interpretar-el-problema",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "Abstracción",
+   "a": "2-abstracción",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "Descomposición descendente y ascendente",
+   "a": "3-descomposición-descendente-y-ascendente",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Modelizar con estructuras de datos",
+   "a": "4-modelizar-con-estructuras-de-datos",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Estrategias: búsqueda y heurísticas",
+   "a": "5-estrategias-búsqueda-y-heurísticas",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "5"
+  },
+  "1.6": {
+   "t": "Pseudocódigo",
+   "a": "6-pseudocódigo",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "6"
+  },
+  "1.7": {
+   "t": "Diagramas de flujo",
+   "a": "7-diagramas-de-flujo",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "7"
+  },
+  "1.8": {
+   "t": "Del diseño al documento",
+   "a": "8-del-diseño-al-documento",
+   "p": "ud01-algoritmos/ud01-teoria",
+   "n": "8"
+  },
+  "2.1": {
+   "t": "Del diseño a las clases",
+   "a": "1-del-diseño-a-las-clases",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Atributos, métodos y constructores",
+   "a": "2-atributos-métodos-y-constructores",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "Tipos y estructuras de datos",
+   "a": "3-tipos-y-estructuras-de-datos",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Control de flujo",
+   "a": "4-control-de-flujo",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Herencia, composición e interfaces",
+   "a": "5-herencia-composición-e-interfaces",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Control de errores con excepciones",
+   "a": "6-control-de-errores-con-excepciones",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "6"
+  },
+  "2.7": {
+   "t": "Depuración y herramientas",
+   "a": "7-depuración-y-herramientas",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "7"
+  },
+  "2.8": {
+   "t": "Buenas prácticas de diseño",
+   "a": "8-buenas-prácticas-de-diseño",
+   "p": "ud02-objetos/ud02-teoria",
+   "n": "8"
+  },
+  "3.1": {
+   "t": "Elegir bibliotecas de terceros",
+   "a": "1-elegir-bibliotecas-de-terceros",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Gestionar dependencias con uv",
+   "a": "2-gestionar-dependencias-con-uv",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "Acceso a datos estructurados",
+   "a": "3-acceso-a-datos-estructurados",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "Acceso a datos no estructurados",
+   "a": "4-acceso-a-datos-no-estructurados",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "El plan de pruebas",
+   "a": "5-el-plan-de-pruebas",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "pytest",
+   "a": "6-pytest",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "6"
+  },
+  "3.7": {
+   "t": "Cobertura y regresión",
+   "a": "7-cobertura-y-regresión",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "7"
+  },
+  "3.8": {
+   "t": "Empaquetar y versionar",
+   "a": "8-empaquetar-y-versionar",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-teoria",
+   "n": "8"
+  },
+  "4.1": {
+   "t": "NumPy en cuadernos Jupyter",
+   "a": "1-numpy-en-cuadernos-jupyter",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "Vectorización y difusión",
+   "a": "2-vectorización-y-difusión",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "pandas: Series y DataFrames",
+   "a": "3-pandas-series-y-dataframes",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "Representar datos y rectas de regresión",
+   "a": "4-representar-datos-y-rectas-de-regresión",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Integrar y limpiar fuentes",
+   "a": "5-integrar-y-limpiar-fuentes",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "El proceso KDD",
+   "a": "6-el-proceso-kdd",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "6"
+  },
+  "4.7": {
+   "t": "Clasificación y regresión",
+   "a": "7-clasificación-y-regresión",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "7"
+  },
+  "4.8": {
+   "t": "Texto y redes sociales",
+   "a": "8-texto-y-redes-sociales",
+   "p": "ud04-analisis-datos/ud04-teoria",
+   "n": "8"
+  },
+  "5.1": {
+   "t": "La neurona artificial",
+   "a": "1-la-neurona-artificial",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "1"
+  },
+  "5.2": {
+   "t": "El perceptrón y los problemas no separables",
+   "a": "2-el-perceptrón-y-los-problemas-no-separables",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "2"
+  },
+  "5.3": {
+   "t": "El perceptrón multicapa",
+   "a": "3-el-perceptrón-multicapa",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "3"
+  },
+  "5.4": {
+   "t": "PyTorch: tensores, módulos y entrenamiento",
+   "a": "4-pytorch-tensores-módulos-y-entrenamiento",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "4"
+  },
+  "5.5": {
+   "t": "Redes supervisadas",
+   "a": "5-redes-supervisadas",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "5"
+  },
+  "5.6": {
+   "t": "Redes no supervisadas: autocodificadores",
+   "a": "6-redes-no-supervisadas-autocodificadores",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "6"
+  },
+  "5.7": {
+   "t": "Cuantización vectorial con k-medias",
+   "a": "7-cuantización-vectorial-con-k-medias",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "7"
+  },
+  "5.8": {
+   "t": "Mapas autoorganizados de Kohonen",
+   "a": "8-mapas-autoorganizados-de-kohonen",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "8"
+  },
+  "5.9": {
+   "t": "Redes recurrentes y de Hopfield",
+   "a": "9-redes-recurrentes-y-de-hopfield",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "9"
+  },
+  "6.1": {
+   "t": "Documentación según los destinatarios",
+   "a": "1-documentación-según-los-destinatarios",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "1"
+  },
+  "6.2": {
+   "t": "Documentar cada componente",
+   "a": "2-documentar-cada-componente",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "2"
+  },
+  "6.3": {
+   "t": "Código autoexplicativo",
+   "a": "3-código-autoexplicativo",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "3"
+  },
+  "6.4": {
+   "t": "Docstrings",
+   "a": "4-docstrings",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "4"
+  },
+  "6.5": {
+   "t": "Generación automática",
+   "a": "5-generación-automática",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "5"
+  },
+  "6.6": {
+   "t": "Documentar las pruebas",
+   "a": "6-documentar-las-pruebas",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "6"
+  },
+  "6.7": {
+   "t": "Mantener la documentación viva",
+   "a": "7-mantener-la-documentación-viva",
+   "p": "ud06-documentacion/ud06-teoria",
+   "n": "7"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Leer un documento de análisis",
+   "a": "práctica-11--leer-un-documento-de-análisis",
+   "p": "ud01-algoritmos/ud01-practicas"
+  },
+  "1.2": {
+   "t": "Descomponer de arriba abajo y de abajo arriba",
+   "a": "práctica-12--descomponer-de-arriba-abajo-y-de-abajo-arriba",
+   "p": "ud01-algoritmos/ud01-practicas"
+  },
+  "1.3": {
+   "t": "Modelizar el reparto como un grafo",
+   "a": "práctica-13--modelizar-el-reparto-como-un-grafo",
+   "p": "ud01-algoritmos/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Pseudocódigo y diagrama de flujo",
+   "a": "práctica-14--pseudocódigo-y-diagrama-de-flujo",
+   "p": "ud01-algoritmos/ud01-practicas"
+  },
+  "1.P": {
+   "t": "El diseño del reequilibrado",
+   "a": "tarea-del-proyecto--el-diseño-del-reequilibrado",
+   "p": "ud01-algoritmos/ud01-practicas"
+  },
+  "2.1": {
+   "t": "Clases a partir de un diagrama",
+   "a": "práctica-21--clases-a-partir-de-un-diagrama",
+   "p": "ud02-objetos/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Tipos, estructuras y control de flujo",
+   "a": "práctica-22--tipos-estructuras-y-control-de-flujo",
+   "p": "ud02-objetos/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Herencia, composición e interfaces",
+   "a": "práctica-23--herencia-composición-e-interfaces",
+   "p": "ud02-objetos/ud02-practicas"
+  },
+  "2.4": {
+   "t": "Excepciones propias",
+   "a": "práctica-24--excepciones-propias",
+   "p": "ud02-objetos/ud02-practicas"
+  },
+  "2.5": {
+   "t": "Cazar errores con el depurador",
+   "a": "práctica-25--cazar-errores-con-el-depurador",
+   "p": "ud02-objetos/ud02-practicas"
+  },
+  "2.P": {
+   "t": "El dominio y el reequilibrado en clases",
+   "a": "tarea-del-proyecto--el-dominio-y-el-reequilibrado-en-clases",
+   "p": "ud02-objetos/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Elegir e integrar una biblioteca",
+   "a": "práctica-31--elegir-e-integrar-una-biblioteca",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Lectores de datos estructurados y no estructurados",
+   "a": "práctica-32--lectores-de-datos-estructurados-y-no-estructurados",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Plan de pruebas con pytest",
+   "a": "práctica-33--plan-de-pruebas-con-pytest",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-practicas"
+  },
+  "3.4": {
+   "t": "Cobertura y pruebas de regresión",
+   "a": "práctica-34--cobertura-y-pruebas-de-regresión",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-practicas"
+  },
+  "3.5": {
+   "t": "Empaquetar y publicar",
+   "a": "práctica-35--empaquetar-y-publicar",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-practicas"
+  },
+  "3.P": {
+   "t": "La versión 0.1.0",
+   "a": "tarea-del-proyecto--la-versión-010",
+   "p": "ud03-bibliotecas-y-paquetes/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Ocupación con NumPy",
+   "a": "práctica-41--ocupación-con-numpy",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Viajes con pandas",
+   "a": "práctica-42--viajes-con-pandas",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Gráficos y regresión",
+   "a": "práctica-43--gráficos-y-regresión",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "4.4": {
+   "t": "Integrar tres fuentes",
+   "a": "práctica-44--integrar-tres-fuentes",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "4.5": {
+   "t": "KDD sobre las incidencias",
+   "a": "práctica-45--kdd-sobre-las-incidencias",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "4.6": {
+   "t": "Clasificar avisos y analizar la red",
+   "a": "práctica-46--clasificar-avisos-y-analizar-la-red",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "4.P": {
+   "t": "El componente de análisis",
+   "a": "tarea-del-proyecto--el-componente-de-análisis",
+   "p": "ud04-analisis-datos/ud04-practicas"
+  },
+  "5.1": {
+   "t": "El perceptrón y el XOR",
+   "a": "práctica-51--el-perceptrón-y-el-xor",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.2": {
+   "t": "Primera red en PyTorch",
+   "a": "práctica-52--primera-red-en-pytorch",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.3": {
+   "t": "Una red para predecir la demanda",
+   "a": "práctica-53--una-red-para-predecir-la-demanda",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.4": {
+   "t": "Un autocodificador para días raros",
+   "a": "práctica-54--un-autocodificador-para-días-raros",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.5": {
+   "t": "Cuantización vectorial con k-medias",
+   "a": "práctica-55--cuantización-vectorial-con-k-medias",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.6": {
+   "t": "Un mapa de Kohonen de las estaciones",
+   "a": "práctica-56--un-mapa-de-kohonen-de-las-estaciones",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.7": {
+   "t": "Una memoria de Hopfield",
+   "a": "práctica-57--una-memoria-de-hopfield",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.P": {
+   "t": "El componente neuronal",
+   "a": "tarea-del-proyecto--el-componente-neuronal",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "6.1": {
+   "t": "Un documento para cada destinatario",
+   "a": "práctica-61--un-documento-para-cada-destinatario",
+   "p": "ud06-documentacion/ud06-practicas"
+  },
+  "6.2": {
+   "t": "La ficha de cada componente",
+   "a": "práctica-62--la-ficha-de-cada-componente",
+   "p": "ud06-documentacion/ud06-practicas"
+  },
+  "6.3": {
+   "t": "Revisión de nombres y comentarios",
+   "a": "práctica-63--revisión-de-nombres-y-comentarios",
+   "p": "ud06-documentacion/ud06-practicas"
+  },
+  "6.4": {
+   "t": "Documentación generada",
+   "a": "práctica-64--documentación-generada",
+   "p": "ud06-documentacion/ud06-practicas"
+  },
+  "6.5": {
+   "t": "Informe de pruebas",
+   "a": "práctica-65--informe-de-pruebas",
+   "p": "ud06-documentacion/ud06-practicas"
+  },
+  "6.P": {
+   "t": "La documentación de la versión 1.0",
+   "a": "tarea-del-proyecto--la-documentación-de-la-versión-10",
+   "p": "ud06-documentacion/ud06-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.1",
+   "1.2"
+  ],
+  "1.2": [
+   "1.2",
+   "1.3"
+  ],
+  "1.3": [
+   "1.4",
+   "1.5"
+  ],
+  "1.4": [
+   "1.6",
+   "1.7"
+  ],
+  "1.P": [
+   "1.8"
+  ],
+  "2.1": [
+   "2.1",
+   "2.2"
+  ],
+  "2.2": [
+   "2.3",
+   "2.4"
+  ],
+  "2.3": [
+   "2.5",
+   "2.8"
+  ],
+  "2.4": [
+   "2.6"
+  ],
+  "2.5": [
+   "2.7"
+  ],
+  "2.P": [
+   "2.1",
+   "2.8"
+  ],
+  "3.1": [
+   "3.1",
+   "3.2"
+  ],
+  "3.2": [
+   "3.3",
+   "3.4"
+  ],
+  "3.3": [
+   "3.5",
+   "3.6"
+  ],
+  "3.4": [
+   "3.7"
+  ],
+  "3.5": [
+   "3.8"
+  ],
+  "3.P": [
+   "3.5",
+   "3.8"
+  ],
+  "4.1": [
+   "4.1",
+   "4.2"
+  ],
+  "4.2": [
+   "4.3"
+  ],
+  "4.3": [
+   "4.4"
+  ],
+  "4.4": [
+   "4.5"
+  ],
+  "4.5": [
+   "4.6",
+   "4.7"
+  ],
+  "4.6": [
+   "4.7",
+   "4.8"
+  ],
+  "4.P": [
+   "4.5",
+   "4.8"
+  ],
+  "5.1": [
+   "5.1",
+   "5.2",
+   "5.3"
+  ],
+  "5.2": [
+   "5.3",
+   "5.4"
+  ],
+  "5.3": [
+   "5.4",
+   "5.5"
+  ],
+  "5.4": [
+   "5.6"
+  ],
+  "5.5": [
+   "5.7"
+  ],
+  "5.6": [
+   "5.8"
+  ],
+  "5.7": [
+   "5.9"
+  ],
+  "5.P": [
+   "5.4",
+   "5.9"
+  ],
+  "6.1": [
+   "6.1"
+  ],
+  "6.2": [
+   "6.2"
+  ],
+  "6.3": [
+   "6.3"
+  ],
+  "6.4": [
+   "6.4",
+   "6.5"
+  ],
+  "6.5": [
+   "6.6"
+  ],
+  "6.P": [
+   "6.7"
+  ]
+ },
+ "teo2pra": {
+  "1.1": [
+   "1.1"
+  ],
+  "1.2": [
+   "1.1",
+   "1.2"
+  ],
+  "1.3": [
+   "1.2"
+  ],
+  "1.4": [
+   "1.3"
+  ],
+  "1.5": [
+   "1.3"
+  ],
+  "1.6": [
+   "1.4"
+  ],
+  "1.7": [
+   "1.4"
+  ],
+  "1.8": [
+   "1.P"
+  ],
+  "2.1": [
+   "2.1",
+   "2.P"
+  ],
+  "2.2": [
+   "2.1"
+  ],
+  "2.3": [
+   "2.2"
+  ],
+  "2.4": [
+   "2.2"
+  ],
+  "2.5": [
+   "2.3"
+  ],
+  "2.8": [
+   "2.3",
+   "2.P"
+  ],
+  "2.6": [
+   "2.4"
+  ],
+  "2.7": [
+   "2.5"
+  ],
+  "3.1": [
+   "3.1"
+  ],
+  "3.2": [
+   "3.1"
+  ],
+  "3.3": [
+   "3.2"
+  ],
+  "3.4": [
+   "3.2"
+  ],
+  "3.5": [
+   "3.3",
+   "3.P"
+  ],
+  "3.6": [
+   "3.3"
+  ],
+  "3.7": [
+   "3.4"
+  ],
+  "3.8": [
+   "3.5",
+   "3.P"
+  ],
+  "4.1": [
+   "4.1"
+  ],
+  "4.2": [
+   "4.1"
+  ],
+  "4.3": [
+   "4.2"
+  ],
+  "4.4": [
+   "4.3"
+  ],
+  "4.5": [
+   "4.4",
+   "4.P"
+  ],
+  "4.6": [
+   "4.5"
+  ],
+  "4.7": [
+   "4.5",
+   "4.6"
+  ],
+  "4.8": [
+   "4.6",
+   "4.P"
+  ],
+  "5.1": [
+   "5.1"
+  ],
+  "5.2": [
+   "5.1"
+  ],
+  "5.3": [
+   "5.1",
+   "5.2"
+  ],
+  "5.4": [
+   "5.2",
+   "5.3",
+   "5.P"
+  ],
+  "5.5": [
+   "5.3"
+  ],
+  "5.6": [
+   "5.4"
+  ],
+  "5.7": [
+   "5.5"
+  ],
+  "5.8": [
+   "5.6"
+  ],
+  "5.9": [
+   "5.7",
+   "5.P"
+  ],
+  "6.1": [
+   "6.1"
+  ],
+  "6.2": [
+   "6.2"
+  ],
+  "6.3": [
+   "6.3"
+  ],
+  "6.4": [
+   "6.4"
+  ],
+  "6.5": [
+   "6.4"
+  ],
+  "6.6": [
+   "6.5"
+  ],
+  "6.7": [
+   "6.P"
+  ]
+ }
+}

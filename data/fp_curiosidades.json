@@ -1,0 +1,100 @@
+{
+ "paginas": {
+  "ud01-algoritmos/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La palabra «algoritmo» viene de un nombre propio",
+    "texto": "«Algoritmo» deriva del nombre del matemático persa Al-Juarismi, que en el siglo IX escribió en Bagdad un tratado sobre el cálculo con las cifras indias. Su obra, traducida al latín, difundió en Europa el sistema de numeración que usamos hoy.",
+    "fuente": "Wikipedia · Al-Juarismi",
+    "url": "https://es.wikipedia.org/wiki/Al-Juarismi"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un algoritmo de 1959 que sigue en los navegadores",
+    "texto": "Edsger Dijkstra ideó en 1956 su algoritmo del camino más corto en unos veinte minutos, sentado en una terraza de Ámsterdam y sin papel, y lo publicó en 1959. Sus variantes, como A*, siguen siendo la base del cálculo de rutas en mapas y videojuegos.",
+    "fuente": "Wikipedia · Algoritmo de Dijkstra",
+    "url": "https://es.wikipedia.org/wiki/Algoritmo_de_Dijkstra"
+   }
+  ],
+  "ud02-objetos/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Python se llama así por un grupo de humor",
+    "texto": "Guido van Rossum empezó a programar Python en las Navidades de 1989 y le puso el nombre por el grupo de humor británico Monty Python, no por la serpiente. Por eso en muchos ejemplos de la documentación aparecen las palabras spam y eggs.",
+    "fuente": "Python · Preguntas frecuentes generales",
+    "url": "https://docs.python.org/es/3/faq/general.html#why-is-it-called-python"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El primer «bicho» informático era real",
+    "texto": "En 1947 el equipo de Grace Hopper encontró una polilla atrapada en un relé del ordenador Mark II de Harvard y la pegó en el cuaderno de registro con la nota «primer caso real de bug encontrado». El término ya se usaba en ingeniería, pero aquella página es la más famosa de la historia de la depuración.",
+    "fuente": "Smithsonian · Log book with computer bug",
+    "url": "https://americanhistory.si.edu/collections/object/nmah_334663"
+   }
+  ],
+  "ud03-bibliotecas-y-paquetes/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Once líneas que rompieron internet",
+    "texto": "En 2016 un programador retiró del registro npm sus paquetes, entre ellos left-pad, de solo once líneas, que rellenaba cadenas con espacios. Miles de proyectos que dependían de él, directa o indirectamente, dejaron de compilarse. Desde entonces, npm no permite retirar paquetes de los que dependen otros.",
+    "fuente": "Wikipedia · npm left-pad incident",
+    "url": "https://en.wikipedia.org/wiki/Npm_left-pad_incident"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Una puerta trasera en una biblioteca de compresión",
+    "texto": "En marzo de 2024 Andres Freund, un ingeniero que investigaba por qué SSH tardaba medio segundo más, descubrió una puerta trasera escondida en las versiones 5.6.0 y 5.6.1 de xz, una biblioteca de compresión presente en muchas distribuciones Linux. Alguien se había ganado durante años la confianza del proyecto para colarla. Elegir dependencias también es una cuestión de seguridad.",
+    "fuente": "Wikipedia · XZ Utils backdoor",
+    "url": "https://en.wikipedia.org/wiki/XZ_Utils_backdoor"
+   }
+  ],
+  "ud04-analisis-datos/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "NumPy ayudó a fotografiar un agujero negro",
+    "texto": "La primera imagen de un agujero negro, publicada en 2019 por el Event Horizon Telescope, se procesó con software científico de Python como NumPy, SciPy, Matplotlib y Astropy. El artículo que presentó NumPy en Nature en 2020 lo cita como ejemplo de su papel en la ciencia.",
+    "fuente": "Nature · Array programming with NumPy (2020)",
+    "url": "https://www.nature.com/articles/s41586-020-2649-2"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Snow y el mapa del cólera",
+    "texto": "En 1854 el médico John Snow marcó en un mapa de Londres las muertes por cólera de un barrio y vio que se concentraban alrededor de una fuente pública de Broad Street. Convenció a las autoridades de quitar la palanca de la bomba. Es uno de los primeros ejemplos de descubrir conocimiento cruzando datos de distintas fuentes.",
+    "fuente": "Wikipedia · John Snow",
+    "url": "https://es.wikipedia.org/wiki/John_Snow"
+   }
+  ],
+  "ud05-redes-neuronales/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Un libro que congeló las redes neuronales",
+    "texto": "En 1969 Marvin Minsky y Seymour Papert publicaron «Perceptrons», donde demostraban que un perceptrón de una capa no puede aprender la función XOR. El libro contribuyó a que el interés por las redes neuronales cayera durante más de una década, hasta que en los años 80 se popularizó la retropropagación para entrenar redes multicapa.",
+    "fuente": "Wikipedia · Perceptrons (libro)",
+    "url": "https://en.wikipedia.org/wiki/Perceptrons_(book)"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Hopfield y Hinton, Nobel de Física",
+    "texto": "El Premio Nobel de Física de 2024 fue para John Hopfield y Geoffrey Hinton por sus descubrimientos fundamentales que permiten el aprendizaje automático con redes neuronales artificiales. A Hopfield se le reconoció precisamente la red asociativa que lleva su nombre, que verás en esta unidad.",
+    "fuente": "NobelPrize.org · Premio Nobel de Física 2024",
+    "url": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+   }
+  ],
+  "ud06-documentacion/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El código se lee más que se escribe",
+    "texto": "Una de las ideas que guían Python, recogida en la PEP 8, es que el código se lee muchas más veces de las que se escribe. Por eso la guía de estilo da tanta importancia a los nombres, la sangría y los comentarios: están pensados para quien lo lea después, que muchas veces es uno mismo.",
+    "fuente": "Python · PEP 8",
+    "url": "https://peps.python.org/pep-0008/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "La sonda que se perdió por un guion",
+    "texto": "En 1962 la NASA destruyó la sonda Mariner 1 a los pocos minutos del lanzamiento porque se desvió de su rumbo. La investigación atribuyó el fallo a un error en la transcripción de una fórmula al programa de guiado: faltaba una barra sobre un símbolo en la especificación. Documentación y código deben coincidir.",
+    "fuente": "Wikipedia · Mariner 1",
+    "url": "https://es.wikipedia.org/wiki/Mariner_1"
+   }
+  ]
+ }
+}

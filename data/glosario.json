@@ -1,0 +1,202 @@
+{
+ "abstraccion": {
+  "t": "Abstracción",
+  "d": "Quedarse con lo esencial de un problema y dejar fuera los detalles que no influyen en su resolución, como representar las estaciones solo con su posición y sus bicis.",
+  "s": "1.2"
+ },
+ "top_down": {
+  "t": "Diseño descendente",
+  "d": "Estrategia que parte del problema completo y lo divide en subproblemas cada vez más pequeños hasta que cada uno es fácil de resolver (top-down). El ascendente (bottom-up) construye primero las piezas pequeñas y las combina.",
+  "s": "1.3"
+ },
+ "algoritmo": {
+  "t": "Algoritmo",
+  "d": "Secuencia finita y ordenada de pasos bien definidos que resuelve un problema.",
+  "s": "1.6"
+ },
+ "pseudocodigo": {
+  "t": "Pseudocódigo",
+  "d": "Descripción de un algoritmo con una mezcla de lenguaje natural y estructuras de programación, sin la sintaxis de ningún lenguaje concreto.",
+  "s": "1.6"
+ },
+ "heuristica": {
+  "t": "Heurística",
+  "d": "Regla práctica que orienta la búsqueda de una solución sin garantizar que sea la óptima, como ir primero a la estación más vacía.",
+  "s": "1.5"
+ },
+ "grafo": {
+  "t": "Grafo",
+  "d": "Estructura formada por nodos unidos por aristas. Sirve para modelizar redes: estaciones unidas por viajes, calles, personas en una red social.",
+  "s": "1.4"
+ },
+ "clase": {
+  "t": "Clase",
+  "d": "Plantilla que define los atributos (datos) y los métodos (comportamiento) de un tipo de objeto. Cada objeto es una instancia de una clase.",
+  "s": "2.1"
+ },
+ "constructor": {
+  "t": "Constructor",
+  "d": "Método que se ejecuta al crear un objeto y prepara su estado inicial. En Python es __init__.",
+  "s": "2.2"
+ },
+ "herencia": {
+  "t": "Herencia",
+  "d": "Relación entre clases en la que una clase hija hereda los atributos y métodos de una clase padre y puede ampliarlos o redefinirlos.",
+  "s": "2.5"
+ },
+ "composicion": {
+  "t": "Composición",
+  "d": "Relación entre clases en la que un objeto contiene otros objetos como partes, como una Red que contiene Estaciones.",
+  "s": "2.5"
+ },
+ "interfaz": {
+  "t": "Interfaz",
+  "d": "Conjunto de métodos que una clase se compromete a ofrecer. En Python se expresa con clases abstractas (abc) o protocolos (typing.Protocol).",
+  "s": "2.5"
+ },
+ "excepcion": {
+  "t": "Excepción",
+  "d": "Señal de que ha ocurrido un error durante la ejecución. Se lanza con raise y se captura con try/except para tratarla sin que el programa se detenga de forma descontrolada.",
+  "s": "2.6"
+ },
+ "depurador": {
+  "t": "Depurador",
+  "d": "Herramienta que permite ejecutar un programa paso a paso, detenerlo en puntos de ruptura e inspeccionar el valor de las variables para encontrar errores.",
+  "s": "2.7"
+ },
+ "dataclass": {
+  "t": "Dataclass",
+  "d": "Clase de Python decorada con @dataclass que genera automáticamente el constructor, la representación y la comparación a partir de los atributos declarados.",
+  "s": "2.3"
+ },
+ "dependencia": {
+  "t": "Dependencia",
+  "d": "Biblioteca de terceros que un proyecto necesita para funcionar. Se declara en pyproject.toml con las versiones admitidas.",
+  "s": "3.1"
+ },
+ "prueba_unitaria": {
+  "t": "Prueba unitaria",
+  "d": "Prueba automática que comprueba una pieza pequeña del código (una función, un método) de forma aislada.",
+  "s": "3.5"
+ },
+ "regresion_pruebas": {
+  "t": "Prueba de regresión",
+  "d": "Prueba que comprueba que algo que funcionaba sigue funcionando tras un cambio, como que el modelo da las mismas predicciones con los mismos datos.",
+  "s": "3.5"
+ },
+ "cobertura": {
+  "t": "Cobertura de código",
+  "d": "Porcentaje de líneas o ramas del código que se ejecutan al pasar las pruebas. Indica qué partes no se están probando.",
+  "s": "3.7"
+ },
+ "paquete": {
+  "t": "Paquete de Python",
+  "d": "Conjunto de módulos organizado en carpetas que se puede instalar con pip o uv. Se describe en pyproject.toml y se distribuye como un fichero wheel.",
+  "s": "3.8"
+ },
+ "semver": {
+  "t": "Versionado semántico",
+  "d": "Convención de números de versión MAYOR.MENOR.PARCHE: se sube el mayor si se rompe la compatibilidad, el menor si se añade algo compatible y el parche si se corrige un error.",
+  "s": "3.8"
+ },
+ "array": {
+  "t": "Array de NumPy",
+  "d": "Estructura de datos multidimensional y homogénea (todos los elementos del mismo tipo) que permite operar con millones de números a la vez de forma muy rápida.",
+  "s": "4.1"
+ },
+ "vectorizar": {
+  "t": "Vectorización",
+  "d": "Escribir las operaciones sobre arrays completos en lugar de con bucles elemento a elemento, para que se ejecuten en código compilado mucho más rápido.",
+  "s": "4.2"
+ },
+ "difusion": {
+  "t": "Difusión (broadcasting)",
+  "d": "Regla de NumPy que permite operar arrays de formas distintas estirando automáticamente las dimensiones de tamaño 1, como restar a una matriz la media de cada columna.",
+  "s": "4.2"
+ },
+ "dataframe": {
+  "t": "DataFrame",
+  "d": "Tabla de pandas con columnas con nombre y tipo y un índice para las filas. Cada columna es una Series.",
+  "s": "4.3"
+ },
+ "kdd": {
+  "t": "KDD",
+  "d": "Knowledge Discovery in Databases: proceso de descubrimiento de conocimiento que va de la selección de los datos a su preprocesado, transformación, minería e interpretación de los patrones encontrados.",
+  "s": "4.6"
+ },
+ "tfidf": {
+  "t": "TF-IDF",
+  "d": "Forma de convertir textos en números que da más peso a las palabras frecuentes en un documento pero raras en el conjunto.",
+  "s": "3.4"
+ },
+ "neurona": {
+  "t": "Neurona artificial",
+  "d": "Unidad de cálculo que multiplica sus entradas por unos pesos, suma un sesgo y aplica una función de activación al resultado.",
+  "s": "5.1"
+ },
+ "perceptron": {
+  "t": "Perceptrón",
+  "d": "La red neuronal más sencilla: una sola neurona con activación escalón que separa dos clases con una recta. No puede resolver problemas que no son linealmente separables, como el XOR.",
+  "s": "5.2"
+ },
+ "separable": {
+  "t": "Linealmente separable",
+  "d": "Se dice de un problema de clasificación cuyas clases se pueden separar con una recta (o un plano en más dimensiones).",
+  "s": "5.2"
+ },
+ "mlp": {
+  "t": "Perceptrón multicapa",
+  "d": "Red neuronal con una o más capas ocultas de neuronas con activación no lineal. Puede aproximar fronteras de decisión de cualquier forma.",
+  "s": "5.3"
+ },
+ "tensor": {
+  "t": "Tensor",
+  "d": "En PyTorch, array multidimensional que puede vivir en la CPU o en la GPU y que registra las operaciones para calcular gradientes automáticamente.",
+  "s": "5.4"
+ },
+ "retropropagacion": {
+  "t": "Retropropagación",
+  "d": "Algoritmo que calcula cuánto contribuye cada peso de una red al error, recorriendo la red de la salida a la entrada, para ajustarlos con el descenso por el gradiente.",
+  "s": "5.3"
+ },
+ "funcion_perdida": {
+  "t": "Función de pérdida",
+  "d": "Función que mide lo lejos que están las predicciones de los valores reales; el entrenamiento consiste en minimizarla. Ejemplos: error cuadrático medio, entropía cruzada.",
+  "s": "5.3"
+ },
+ "autocodificador": {
+  "t": "Autocodificador",
+  "d": "Red neuronal no supervisada que aprende a reconstruir su entrada pasando por una capa estrecha, que guarda una representación comprimida de los datos.",
+  "s": "5.6"
+ },
+ "cuantizacion": {
+  "t": "Cuantización vectorial",
+  "d": "Representar cada vector de datos por el más cercano de un pequeño conjunto de vectores prototipo (centroides), como hace k-medias.",
+  "s": "5.7"
+ },
+ "som": {
+  "t": "Mapa autoorganizado (SOM)",
+  "d": "Red neuronal no supervisada, propuesta por Teuvo Kohonen, que coloca los datos en una rejilla de neuronas de modo que los datos parecidos caen en neuronas vecinas.",
+  "s": "5.8"
+ },
+ "hopfield": {
+  "t": "Red de Hopfield",
+  "d": "Red neuronal recurrente que funciona como memoria asociativa: almacena patrones y, a partir de una versión incompleta o con ruido, converge hacia el patrón guardado más parecido.",
+  "s": "5.9"
+ },
+ "recurrente": {
+  "t": "Red recurrente",
+  "d": "Red neuronal con conexiones que vuelven hacia atrás, de modo que su salida depende también de su estado anterior. Sirve para secuencias y memorias.",
+  "s": "5.9"
+ },
+ "docstring": {
+  "t": "Docstring",
+  "d": "Cadena de texto al principio de un módulo, clase o función de Python que la describe. La leen help(), los editores y las herramientas de documentación automática.",
+  "s": "6.4"
+ },
+ "ficha_modelo": {
+  "t": "Ficha del modelo",
+  "d": "Documento que describe un modelo de aprendizaje automático: uso previsto, datos, métricas, limitaciones y cómo reproducirlo (model card).",
+  "s": "6.2"
+ }
+}

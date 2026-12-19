@@ -1,0 +1,51 @@
+# Resultados de Aprendizaje (RA) y Criterios de Evaluación (CE)
+# Módulo 5149 · Desarrollo de componentes software para sistemas de aprendizaje automático · 11 ECTS · 90 horas
+# Texto literal del Real Decreto 183/2026, de 11 de marzo (BOE-A-2026-5869) (BOE-A-2026-5869).
+# https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5869
+RA1:
+  titulo: "Modeliza algoritmos de carácter general y específicos de Inteligencia Artificial, previa interpretación, usando lenguajes propios del sector para integrarlos en sistemas de Inteligencia Artificial."
+  ce:
+    a: "Se han interpretado los problemas que hay que resolver, abstrayendo con pautas lógicas las guías y bases para elaborar los algoritmos que los solucionan, a partir de la documentación y gráficos de análisis y diseño del problema."
+    b: "Se han descompuesto los problemas que se van a resolver, modularizándolos usando estrategias top-down o bottom-up."
+    c: "Se han modelizado los problemas que hay que resolver usando la herramienta de la abstracción lógica y siguiendo algoritmos y técnicas para abordar su resolución de forma simplificada."
+    d: "Se han representado los algoritmos, usando herramientas al efecto de modularización y prototipado tales como pseudocódigo y diagramas de flujo."
+RA2:
+  titulo: "Elabora programas para Inteligencia Artificial bajo el paradigma de Programación Orientada a Objetos (POO) en lenguajes de uso propio del sector para aplicar los algoritmos elaborados, siguiendo especificaciones de análisis y diseño."
+  ce:
+    a: "Se han codificado unas clases definidas, sus atributos, métodos e interfaces utilizando el lenguaje de programación elegido, interpretando los modelos desarrollados en el análisis."
+    b: "Se han gestionado los tipos y estructuras de datos básicos y los tipos complejos, aplicándolos a los atributos, parámetros de métodos y/o clases."
+    c: "Se han aplicado herramientas estructuradas de programación tales como asignaciones, condiciones, bucles e iteraciones, entre otras, siguiendo los algoritmos elaborados para resolver los problemas planteados."
+    d: "Se han codificado las relaciones entre clases, derivando o extendiendo clases hija de las clases base o padre asociadas, manteniendo las restricciones, visibilidad, multiplicidades, herencia y otras características especificadas, tales como gestión del envío de mensajes."
+    e: "Se han determinado los objetos, interpretando las especificaciones establecidas en el análisis y diseño y los algoritmos, programando los constructores e instanciando las clases definidas."
+    f: "Se ha implementado un control de errores se implementa en el código, usando las sentencias y mecanismo propios del lenguaje tales como Try-Catch u otros."
+    g: "Se han empleado herramientas de desarrollo y depuración para facilitar el proceso de generación del código, detectando y corrigiendo errores en el código."
+    h: "Se han utilizado componentes y librerías de terceros, seleccionándolos según las necesidades, interpretando su documentación e implementando su uso."
+    i: "Se ha programado el acceso y manipulación de datos estructurados y no estructurados externos, utilizando librerías disponibles e integrándolas en la aplicación, codificando programas a partir de ellas."
+    j: "Se ha ejecutado un plan de pruebas, siguiendo criterios de calidad, discriminando los tipos de prueba, diagnosticando y resolviendo los problemas detectados."
+    k: "Se han integrado en paquetes y librerías para su uso posterior en futuras aplicaciones los elementos elaborados susceptibles de ser compartidos, usando herramientas de gestión de versiones y publicación."
+RA3:
+  titulo: "Programa sistemas de redes neuronales de extracción del conocimiento de la Inteligencia Artificial para la predicción de tendencias o la organización y descripción de datos, codificando programas mediante técnicas y algoritmos al efecto bajo supervisión de la persona científica de datos responsable."
+  ce:
+    a: "Se han programado algoritmos de aprendizaje automático supervisados (predictivos), usando redes neuronales con el objeto de predecir un dato (variable objetivo) desconocido a priori, a partir de otros datos conocidos."
+    b: "Se han programado los algoritmos de aprendizaje automático no supervisados, usando redes neuronales, buscando descubrir patrones (estructuras) y tendencias en los datos, con el objetivo de organizar los datos de la manera especificada para el proyecto o describir su estructura."
+    c: "Se ha programado código siguiendo métodos de cuantización (clustering) de vectores tales como K-mean, con el enfoque de examinar y presentar, datos complejos de manera más simple, para su análisis."
+    d: "Se ha representado el espacio de entrada de las muestras de entrenamiento, programando código que use técnicas tales como «mapas auto organizativos de Kohonen», SOM-Self-Organizing Maps (SOM)."
+    e: "Se han simulado redes asociativas, programando código en base a técnicas tales como «Programación de Redes de Hopfield» o redes recursivas recurrentes para garantizar la convergencia a un mínimo local."
+    f: "Se ha explorado la resolución de problemas que no son linealmente separables programando técnicas tales como Redes Neuronales con Perceptrones Multicapa u otras."
+RA4:
+  titulo: "Programa software para la extracción de patrones preparatorios aplicables en aprendizaje automático (Machine Learning –ML-) usando librerías predefinidas, para aplicar un análisis estadístico de los datos, bajo supervisión de la persona científica de datos responsable."
+  ce:
+    a: "Se ha codificado un software de análisis de datos, a partir de librerías tales como Numpy en Jupyter, usando array multidimensional homogéneo."
+    b: "Se han manipulado los datos, previo análisis, usando librerías tales como Pandas que proporciona estructuras de datos y funcionalidades al efecto tales como series y DataFrames."
+    c: "Se han representado los datos, usando librerías tipo Plotter tales como Matplotlib y Seaborn y programación de rectas y curvas de regresión de los datos de ajuste."
+    d: "Se han integrado los datos, unificando y uniformando instancias provenientes de distintas fuentes, eliminando atributos redundantes y limpiando los datos, tratando los valores faltantes y el ruido de datos."
+    e: "Se han filtrado los repositorios de información, descubriendo y extrayendo información siguiendo un proceso tal como Knowledge Discovery in Data bases (KDD)."
+    f: "Se han aplicado los algoritmos tales como clasificación, regresión lineal, regresión logística, uso de árboles de decisión, uso de polinomios y variabilidad al análisis del lenguaje natural (NLP) y redes sociales, escribiendo el código para extraer y clasificar información."
+RA5:
+  titulo: "Elabora la documentación del código desarrollado para sistemas de Inteligencia Artificial según los estándares de la organización, garantizando su futuro mantenimiento."
+  ce:
+    a: "Se ha redactado la documentación, tal como manuales, guías para las personas desarrolladoras, administradoras o usuarias, entre otras, recogiendo información de utilidad según las personas destinatarias."
+    b: "Se ha redactado la documentación correspondiente a cada componente, de acuerdo con las normas y modelos incluidos en el diseño de la aplicación."
+    c: "Se han añadido al código los comentarios, identificadores con nombres autoexplicativos (mnemotécnicos), tabulaciones u otros, documentándolo para la mejor comprensión del programa."
+    d: "Se ha generado la documentación de un componente desarrollado mediante las herramientas de producción automática de documentación a partir del texto incluido en dicho componente software."
+    e: "Se han documentado los procedimientos de ejecución de las pruebas unitarias y de regresión, así como los resultados de las mismas."

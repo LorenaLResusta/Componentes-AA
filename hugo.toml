@@ -1,0 +1,73 @@
+# Sitio Hugo de los apuntes de Desarrollo de componentes software para sistemas de aprendizaje automático (5149) · Curso de especialización
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Componentes-AA/"
+locale = "es-es"
+title = "Desarrollo de componentes software para aprendizaje automático · Curso de especialización"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 5149 Desarrollo de componentes software para sistemas de aprendizaje automático · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "Tutorial de Python (en español)"
+    url = "https://docs.python.org/es/3/tutorial/"
+    weight = 10
+  [[menu.after]]
+    name = "NumPy · Guía para principiantes"
+    url = "https://numpy.org/doc/stable/user/absolute_beginners.html"
+    weight = 20
+  [[menu.after]]
+    name = "PyTorch · Tutoriales"
+    url = "https://docs.pytorch.org/tutorials/"
+    weight = 30
+  [[menu.after]]
+    name = "pytest · Documentación"
+    url = "https://docs.pytest.org/"
+    weight = 40
+  [[menu.after]]
+    name = "Guía de empaquetado de Python"
+    url = "https://packaging.python.org/en/latest/"
+    weight = 50
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]
