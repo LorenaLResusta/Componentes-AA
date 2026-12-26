@@ -355,6 +355,9 @@ Buenas prácticas:
 - Usa `with` para recursos (ficheros, conexiones): se cierran aunque haya una excepción.
 - Registra con `logging`, no con `print`: se puede filtrar por nivel y llevar a un fichero.
 
+> [!WARNING]
+> **Error típico:** `except: pass`. El programa sigue como si nada con datos malos. Captura solo el error que sabes tratar.
+
 {{< practicas "2.6" >}}
 
 ## 7. Depuración y herramientas
@@ -422,3 +425,6 @@ Las clases de los componentes de IA viven años y las tocan muchas personas. Alg
   answer: 1
   explain: "La traza se lee de abajo arriba."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-objetos/ud02-juego/): quiz, parejas y caza de errores.

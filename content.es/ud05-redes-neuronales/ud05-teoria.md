@@ -163,6 +163,9 @@ torch.sigmoid(red(X)).round()                    # tensor([[0.], [1.], [1.], [0.
 
 Esos **cinco pasos** son el bucle de entrenamiento de cualquier red, desde este XOR hasta un modelo de lenguaje. Con datos reales se añaden los **lotes** (`DataLoader`), la separación en entrenamiento y validación, y la **parada temprana** cuando la pérdida de validación deja de bajar.
 
+> [!TIP]
+> **Prueba con diez ejemplos.** Una red sana los memoriza en segundos. Si no puede, el fallo está en el código, no en los datos.
+
 {{< practicas "5.4" >}}
 
 ## 5. Redes supervisadas
@@ -338,3 +341,6 @@ Los patrones son vectores de +1 y −1 (por ejemplo, el perfil de ocupación de 
   answer: 1
   explain: "Es una memoria asociativa: recupera a partir de una versión con ruido."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-redes-neuronales/ud05-juego/): quiz, parejas y caza de errores.

@@ -13,5 +13,6 @@ Un componente útil se apoya en **bibliotecas de terceros**, lee datos de fuera,
 |---|---|
 | [Teoría](/ud03-bibliotecas-y-paquetes/ud03-teoria/) | Elegir dependencias, leer documentación, datos estructurados y no estructurados, plan de pruebas, pytest, dobles de prueba, cobertura, regresión, pyproject, versiones semánticas, construir y publicar (6 h) |
 | [Prácticas](/ud03-bibliotecas-y-paquetes/ud03-practicas/) | Elegir e integrar bibliotecas, lectores de datos, plan de pruebas, cobertura y regresión, empaquetar y publicar, y tarea del proyecto (8 h) |
+| [Juego](/ud03-bibliotecas-y-paquetes/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 14 horas (6 h de teoría y 8 h de prácticas).

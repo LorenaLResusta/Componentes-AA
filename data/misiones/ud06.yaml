@@ -1,0 +1,53 @@
+quiz:
+- q: "¿Qué lee primero quien llega nuevo al proyecto?"
+  o: ["El README", "Todo el código", "Los registros", "La licencia"]
+  e: "Qué es, cómo se instala y un ejemplo."
+  ref: "1-documentación-según-los-destinatarios"
+- q: "¿Qué incluye un buen docstring?"
+  o: ["Qué hace, parámetros, qué devuelve y errores", "El código repetido", "La fecha", "Un chiste"]
+  e: "Las herramientas lo convierten en documentación."
+  ref: "4-docstrings"
+- q: "¿Qué nombre se explica solo?"
+  o: ["`minutos_espera`", "`x2`", "`dato`", "`tmp_final_v3`"]
+  e: "Un buen nombre ahorra un comentario."
+  ref: "3-código-autoexplicativo"
+- q: "¿Por qué se genera la documentación en la CI?"
+  o: ["Para que esté siempre al día con el código", "Para gastar minutos", "Por estética", "Por obligación legal"]
+  e: "Y si un ejemplo falla, te enteras."
+  ref: "7-mantener-la-documentación-viva"
+- q: "¿Qué se documenta de una prueba?"
+  o: ["Qué comprueba y qué resultado se espera", "El autor", "El color", "Nada"]
+  e: "Un nombre como `test_no_caben_mas_bicis` ya ayuda."
+  ref: "6-documentar-las-pruebas"
+- q: "¿Qué indica un CHANGELOG?"
+  o: ["Qué cambia en cada versión", "Los fallos ocultos", "El sueldo", "Las visitas"]
+  e: "Separa añadidos, cambios y arreglos."
+  ref: "7-mantener-la-documentación-viva"
+- q: "La documentación contradice al código. ¿Qué es peor?"
+  o: ["Es peor que no tener documentación: engaña", "Da igual", "Es normal", "Nadie la lee"]
+  e: "Cámbiala en el mismo PR que el código."
+  ref: "7-mantener-la-documentación-viva"
+parejas:
+- ["README", "Puerta de entrada"]
+- ["Docstring", "Texto dentro de la función"]
+- ["Ficha de modelo", "Uso, datos, límites y métricas"]
+- ["doctest", "Prueba los ejemplos"]
+- ["mkdocs", "Web a partir de Markdown"]
+- ["ADR", "Por qué se tomó una decisión"]
+caza:
+  titulo: "Función documentada con tres errores"
+  lineas:
+  - ["def espera_media(viajes: list[float]) -> float:"]
+  - ["    \"\"\"Calcula la espera media en horas.", "La función trabaja en minutos: la unidad está mal."]
+  - [""]
+  - ["    Parámetros:"]
+  - ["        viajes: minutos de espera de cada viaje."]
+  - [""]
+  - ["    Devuelve:"]
+  - ["        La media en minutos, o 0 si la lista está vacía.", "No es cierto: con la lista vacía falla. O se cambia el texto o el código."]
+  - [""]
+  - ["    Ejemplo:"]
+  - ["        >>> espera_media([2, 4])"]
+  - ["        4.0", "La media de 2 y 4 es 3.0. doctest lo habría detectado."]
+  - ["    \"\"\""]
+  - ["    return sum(viajes) / len(viajes)"]

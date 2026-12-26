@@ -132,6 +132,9 @@ Un **plan de pruebas** dice qué se va a probar, cómo y con qué criterio se da
 
 Para cada función se buscan los casos **normales**, los **límites** (0, 1, el máximo, una lista vacía) y los **erróneos** (tipos equivocados, valores imposibles). Un plan sencillo se escribe como tabla: identificador, componente, caso, entrada, resultado esperado y nivel.
 
+> [!TIP]
+> **Tres pruebas por función:** un caso normal, un caso límite y uno que deba fallar. Con eso encuentras la mayoría de los errores.
+
 {{< practicas "3.5" >}}
 
 ## 6. pytest
@@ -292,3 +295,6 @@ El fichero **wheel** (`.whl`) es el que se instala; también se puede adjuntar a
   answer: 1
   explain: "Las pruebas unitarias deben ser rápidas y no depender de internet."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-bibliotecas-y-paquetes/ud03-juego/): quiz, parejas y caza de errores.

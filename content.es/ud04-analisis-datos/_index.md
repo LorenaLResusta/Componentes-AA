@@ -13,5 +13,6 @@ Los componentes de IA trabajan con **datos en memoria**. Programas análisis con
 |---|---|
 | [Teoría](/ud04-analisis-datos/ud04-teoria/) | NumPy: arrays, vectorización, difusión; pandas: Series y DataFrames; matplotlib y seaborn, rectas y curvas de regresión; integrar y limpiar; KDD; clasificación, regresión lineal y logística, árboles, polinomios, texto y grafos (7 h) |
 | [Prácticas](/ud04-analisis-datos/ud04-practicas/) | NumPy vectorizado, pandas, regresión dibujada, integración de fuentes, KDD, clasificar avisos, red de estaciones y tarea del proyecto (11 h) |
+| [Juego](/ud04-analisis-datos/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 18 horas (7 h de teoría y 11 h de prácticas).

@@ -188,6 +188,9 @@ integrado = (ocupacion
 
 El parámetro `validate` hace que pandas lance un error si la unión no es del tipo esperado (por ejemplo, si hay duplicados que multiplicarían filas sin avisar). Tras cada unión, **comprueba** el número de filas.
 
+> [!TIP]
+> **Cuenta las filas antes y después de cada unión.** Si han crecido sin esperarlo, la clave está repetida.
+
 {{< practicas "4.5" >}}
 
 ## 6. El proceso KDD
@@ -320,3 +323,6 @@ comunidades = louvain_communities(G.to_undirected(), weight="weight", seed=2026)
   answer: 1
   explain: "Es una medida de centralidad."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-analisis-datos/ud04-juego/): quiz, parejas y caza de errores.

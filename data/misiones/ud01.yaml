@@ -1,0 +1,54 @@
+quiz:
+- q: "¿Qué es lo primero ante un problema nuevo?"
+  o: ["Entender qué se pide, con qué datos y qué límites", "Escribir código", "Elegir el lenguaje", "Dibujar la interfaz"]
+  e: "Un problema mal entendido se resuelve mal."
+  ref: "1-interpretar-el-problema"
+- q: "¿Qué es abstraer?"
+  o: ["Quedarse con lo que importa y quitar lo demás", "Copiar todo", "Hacerlo más difícil", "Dibujar"]
+  e: "El plano del metro no muestra las curvas reales."
+  ref: "2-abstracción"
+- q: "Divides «repartir bicis» en «ver qué falta», «elegir ruta» y «mover». ¿Qué has hecho?"
+  o: ["Descomponer de arriba abajo", "Abstraer", "Probar", "Compilar"]
+  e: "Cada parte se resuelve y se prueba por separado."
+  ref: "3-descomposición-descendente-y-ascendente"
+- q: "Necesitas saber al momento cuántas bicis hay en una estación por su código. ¿Qué estructura usas?"
+  o: ["Un diccionario", "Una lista sin orden", "Una pila", "Un texto"]
+  e: "Acceso directo por clave."
+  ref: "4-modelizar-con-estructuras-de-datos"
+- q: "¿Qué es un algoritmo voraz?"
+  o: ["Elige lo mejor en cada paso, sin volver atrás", "El que más memoria gasta", "El que prueba todo", "El más lento"]
+  e: "Rápido, pero no siempre da la mejor solución."
+  ref: "5-estrategias-búsqueda-y-heurísticas"
+- q: "¿Qué debe tener un buen pseudocódigo?"
+  o: ["Pasos claros, sin depender de un lenguaje", "Puntos y coma", "Colores", "Bibliotecas"]
+  e: "Quien no sabe Python debe entenderlo."
+  ref: "6-pseudocódigo"
+- q: "¿Qué forma tiene el inicio en un diagrama de flujo?"
+  o: ["Óvalo", "Rombo", "Rectángulo", "Triángulo"]
+  e: "El rectángulo es una acción."
+  ref: "7-diagramas-de-flujo"
+parejas:
+- ["Lista", "Elementos en orden"]
+- ["Conjunto", "Sin repetidos"]
+- ["Cola", "El primero que entra sale primero"]
+- ["Pila", "El último que entra sale primero"]
+- ["Grafo", "Nodos y conexiones"]
+- ["Dijkstra", "Camino de menor coste"]
+caza:
+  titulo: "Pseudocódigo del reparto con tres errores"
+  lineas:
+  - ["REPARTIR(estaciones, plazas)"]
+  - ["  carga <- 0"]
+  - ["  ruta <- lista vacía"]
+  - ["  MIENTRAS haya estaciones desequilibradas"]
+  - ["    e <- la desequilibrada más cercana"]
+  - ["    SI e tiene bicis de más ENTONCES"]
+  - ["      n <- sobrantes(e)", "Falta el límite: mínimo entre sobrantes(e) y plazas - carga."]
+  - ["      carga <- carga + n"]
+  - ["    SI NO"]
+  - ["      n <- faltantes(e)", "No se puede dejar más de lo que se lleva: mínimo entre faltantes(e) y carga."]
+  - ["      carga <- carga - n"]
+  - ["    añadir (e, n) a ruta"]
+  - ["    # e sigue marcada como desequilibrada", "Hay que actualizar la estación o el bucle no acabará nunca."]
+  - ["  FIN MIENTRAS"]
+  - ["  DEVOLVER ruta"]

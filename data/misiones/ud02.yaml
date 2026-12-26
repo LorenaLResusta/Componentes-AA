@@ -1,0 +1,54 @@
+quiz:
+- q: "¿Qué es `self`?"
+  o: ["El objeto sobre el que se llama al método", "La clase", "Una palabra reservada para errores", "Un módulo"]
+  e: "Python lo pasa solo."
+  ref: "2-atributos-métodos-y-constructores"
+- q: "Un `Predictor` usa un `Escalador` dentro. ¿Qué relación es?"
+  o: ["Composición: tiene un", "Herencia: es un", "Ninguna", "Una excepción"]
+  e: "Prefiere la composición a la herencia."
+  ref: "5-herencia-composición-e-interfaces"
+- q: "¿Qué hace `@property`?"
+  o: ["Usa un método como si fuera un atributo", "Hace pública la clase", "Crea una tabla", "Borra un atributo"]
+  e: "Permite validar sin cambiar cómo se usa."
+  ref: "2-atributos-métodos-y-constructores"
+- q: "¿Qué indica `list[int]` en un parámetro?"
+  o: ["El tipo esperado, como ayuda para personas y herramientas", "Un límite de tamaño", "Una conversión automática", "Un error"]
+  e: "Python no lo comprueba al ejecutar. mypy, sí."
+  ref: "3-tipos-y-estructuras-de-datos"
+- q: "¿Cuándo se ejecuta el bloque `finally`?"
+  o: ["Siempre", "Solo si hay error", "Solo si no hay error", "Nunca"]
+  e: "Sirve para liberar recursos."
+  ref: "6-control-de-errores-con-excepciones"
+- q: "¿Qué hace un punto de ruptura?"
+  o: ["Para el programa ahí para que mires las variables", "Rompe el programa", "Borra una línea", "Mide el tiempo"]
+  e: "`breakpoint()` abre el depurador."
+  ref: "7-depuración-y-herramientas"
+- q: "Una clase lee ficheros, entrena, dibuja y envía correos. ¿Qué principio incumple?"
+  o: ["Responsabilidad única", "Herencia", "Polimorfismo", "Ninguno"]
+  e: "Si describes la clase con muchas «y», divídela."
+  ref: "8-buenas-prácticas-de-diseño"
+parejas:
+- ["Clase", "Plantilla"]
+- ["Objeto", "Elemento concreto creado con la plantilla"]
+- ["Método", "Función de una clase"]
+- ["Excepción", "Aviso de que algo ha ido mal"]
+- ["dataclass", "Clase para guardar datos"]
+- ["Protocol", "Qué métodos debe tener"]
+caza:
+  titulo: "Clase Estación con tres fallos"
+  lineas:
+  - ["class Estacion:"]
+  - ["    def __init__(self, codigo, capacidad, avisos=[]):", "La lista se comparte entre todos los objetos. Se usa None y se crea dentro."]
+  - ["        self.codigo = codigo"]
+  - ["        self.capacidad = capacidad"]
+  - ["        self.bicis = 0"]
+  - ["        self.avisos = avisos"]
+  - ["    def deja(self, n):"]
+  - ["        self.bicis += n", "No comprueba la capacidad. Debe lanzar ValueError si no caben."]
+  - ["    def coge(self, n):"]
+  - ["        try:"]
+  - ["            if n > self.bicis:"]
+  - ["                raise ValueError(\"No hay tantas bicis\")"]
+  - ["            self.bicis -= n"]
+  - ["        except:"]
+  - ["            pass", "Oculta cualquier error. Se deja salir la excepción para que la trate quien llama."]

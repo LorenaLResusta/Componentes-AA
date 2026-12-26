@@ -91,6 +91,9 @@ En el **diseño ascendente** (*bottom-up*) se programan y prueban primero las pi
 
 Una buena descomposición produce módulos con **una sola responsabilidad**, con entradas y salidas claras y que dependen poco unos de otros: así se pueden programar, probar y cambiar por separado. Ese es el germen de los **componentes** de este módulo.
 
+> [!TIP]
+> **Resuélvelo primero a mano.** Hazlo con tres estaciones y un papel. Los pasos que has seguido son casi el algoritmo.
+
 {{< practicas "1.3" >}}
 
 ## 4. Modelizar con estructuras de datos
@@ -326,3 +329,6 @@ El resultado de esta fase es un **documento de diseño** que cualquier persona d
   answer: 2
   explain: "El rombo tiene una salida para cada respuesta posible."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-algoritmos/ud01-juego/): quiz, parejas y caza de errores.
