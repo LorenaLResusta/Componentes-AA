@@ -1,0 +1,52 @@
+quiz:
+- q: "¿Qué calcula una neurona artificial?"
+  o: ["Una suma con pesos y una función de activación", "Una media", "Un porcentaje", "Un texto"]
+  e: "Los pesos son lo que aprende."
+  ref: "1-la-neurona-artificial"
+- q: "¿Qué mide la función de pérdida?"
+  o: ["Lo lejos que está la predicción de la realidad", "El tiempo", "La memoria", "El número de capas"]
+  e: "Entrenar es hacerla pequeña."
+  ref: "4-pytorch-tensores-módulos-y-entrenamiento"
+- q: "¿Qué pasa si la tasa de aprendizaje es demasiado alta?"
+  o: ["El error salta y no baja", "Aprende mejor", "Tarda más", "Nada"]
+  e: "Demasiado baja, tarda una eternidad."
+  ref: "4-pytorch-tensores-módulos-y-entrenamiento"
+- q: "¿Qué capa tiene una red para tres clases en la salida?"
+  o: ["Tres neuronas", "Una por ejemplo", "Cien", "Ninguna"]
+  e: "Con softmax se convierten en probabilidades."
+  ref: "5-redes-supervisadas"
+- q: "¿Cómo detecta averías un autocodificador entrenado con datos normales?"
+  o: ["Reconstruye mal lo que es raro", "Las conoce todas", "Las cuenta", "No puede"]
+  e: "Un error de reconstrucción alto da la alarma."
+  ref: "6-redes-no-supervisadas-autocodificadores"
+- q: "¿Qué red tiene memoria de lo anterior?"
+  o: ["La recurrente", "El perceptrón", "k-medias", "Una tabla"]
+  e: "Sirve para series y secuencias."
+  ref: "9-redes-recurrentes-y-de-hopfield"
+- q: "Comprimes una imagen a 16 colores con k-medias. ¿Qué técnica es?"
+  o: ["Cuantización vectorial", "Clasificación", "Regresión", "Cifrado"]
+  e: "Cada píxel guarda el número de su color."
+  ref: "7-cuantización-vectorial-con-k-medias"
+parejas:
+- ["ReLU", "Deja pasar solo lo positivo"]
+- ["Época", "Una vuelta a todos los datos"]
+- ["Lote", "Ejemplos que se procesan juntos"]
+- ["Optimizador", "Ajusta los pesos"]
+- ["Tensor", "Array de varias dimensiones"]
+- ["Hopfield", "Recupera patrones guardados"]
+caza:
+  titulo: "Entrenamiento en PyTorch con tres fallos"
+  lineas:
+  - ["red = nn.Sequential(nn.Linear(8, 32), nn.Linear(32, 1))", "Sin activación entre capas equivale a una sola capa. Falta nn.ReLU()."]
+  - ["opt = torch.optim.Adam(red.parameters(), lr=1e-3)"]
+  - ["perdida = nn.MSELoss()"]
+  - ["for epoca in range(50):"]
+  - ["    red.train()"]
+  - ["    for x, y in cargador:"]
+  - ["        sal = red(x)"]
+  - ["        error = perdida(sal, y)"]
+  - ["        error.backward()", "Falta opt.zero_grad() antes: los gradientes se acumulan de un lote a otro."]
+  - ["        opt.step()"]
+  - ["red.eval()"]
+  - ["pred = red(x_test)", "Para predecir se usa with torch.no_grad() y se ahorra memoria."]
+  - ["print(perdida(pred, y_test))"]

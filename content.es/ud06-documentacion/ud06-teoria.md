@@ -255,3 +255,6 @@ La documentación desfasada es peor que no tener documentación, porque engaña.
   answer: 1
   explain: "Cada cambio de referencia debe documentarse con su motivo."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-documentacion/ud06-juego/): quiz, parejas y caza de errores.

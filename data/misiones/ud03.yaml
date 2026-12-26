@@ -1,0 +1,59 @@
+quiz:
+- q: "¿Qué miras antes de usar una biblioteca?"
+  o: ["Licencia, mantenimiento y vulnerabilidades", "El logotipo", "El nombre", "El número de letras"]
+  e: "Su último cambio dice mucho."
+  ref: "1-elegir-bibliotecas-de-terceros"
+- q: "¿Qué hace `uv sync`?"
+  o: ["Deja el entorno igual que el fichero de bloqueo", "Sube código", "Borra Python", "Ejecuta pruebas"]
+  e: "Todo el equipo tiene las mismas versiones."
+  ref: "2-gestionar-dependencias-con-uv"
+- q: "¿Qué prepara una *fixture* de pytest?"
+  o: ["Lo que necesitan varias pruebas", "El informe", "La versión", "La licencia"]
+  e: "Por ejemplo, una red con tres estaciones."
+  ref: "6-pytest"
+- q: "¿Qué pruebas son más útiles en una función?"
+  o: ["Caso normal, límites y errores", "Solo el normal", "Solo el imposible", "Ninguna"]
+  e: "El cero, el vacío y el máximo esconden muchos fallos."
+  ref: "5-el-plan-de-pruebas"
+- q: "Arreglas un fallo. ¿Qué añades?"
+  o: ["Una prueba que lo reproduzca", "Un comentario", "Nada", "Una captura"]
+  e: "Así no volverá sin que te enteres."
+  ref: "7-cobertura-y-regresión"
+- q: "¿Qué es una rueda (`.whl`)?"
+  o: ["Un paquete de Python listo para instalar", "Un bucle", "Un registro", "Un gráfico"]
+  e: "Se crea con `uv build`."
+  ref: "8-empaquetar-y-versionar"
+- q: "¿Cómo lees texto de un PDF o de una imagen?"
+  o: ["Con una biblioteca específica u OCR", "Con `open()`", "Con SQL", "No se puede"]
+  e: "Revisa siempre el resultado."
+  ref: "4-acceso-a-datos-no-estructurados"
+parejas:
+- ["`pyproject.toml`", "Datos y dependencias del proyecto"]
+- ["`uv.lock`", "Versiones exactas"]
+- ["Mock", "Sustituto controlado en una prueba"]
+- ["Cobertura", "Líneas ejecutadas por las pruebas"]
+- ["Regresión", "Algo que funcionaba y se ha roto"]
+- ["SemVer", "Mayor, menor y parche"]
+caza:
+  titulo: "Pruebas con pytest y tres errores"
+  lineas:
+  - ["import pytest"]
+  - ["from biciturialib import Estacion"]
+  - [""]
+  - ["@pytest.fixture"]
+  - ["def est():"]
+  - ["    return Estacion(\"V01\", capacidad=10)"]
+  - [""]
+  - ["def test_deja(est):"]
+  - ["    est.deja(4)"]
+  - ["    assert est.bicis == 4"]
+  - [""]
+  - ["def test_no_caben(est):"]
+  - ["    est.deja(11)", "Debe comprobar el error: with pytest.raises(ValueError)."]
+  - [""]
+  - ["def test_coge(est):"]
+  - ["    est.coge(2)", "La estación empieza vacía: primero hay que dejar bicis."]
+  - ["    assert est.bicis == 2"]
+  - [""]
+  - ["def comprueba_vacia(est):", "pytest solo ejecuta funciones que empiezan por test_."]
+  - ["    assert est.bicis == 0"]

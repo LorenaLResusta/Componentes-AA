@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Por qué NumPy es más rápido que un bucle?"
+  o: ["Opera sobre el array completo con código compilado", "Usa Internet", "Salta datos", "Redondea"]
+  e: "Se llama vectorizar."
+  ref: "2-vectorización-y-difusión"
+- q: "¿Qué diferencia un DataFrame de una Series?"
+  o: ["El DataFrame tiene varias columnas", "Son lo mismo", "La Series tiene filas", "El DataFrame no tiene índice"]
+  e: "Cada columna de un DataFrame es una Series."
+  ref: "3-pandas-series-y-dataframes"
+- q: "¿Qué te dice una recta de regresión?"
+  o: ["Cuánto cambia una variable, de media, al cambiar otra", "La causa", "El futuro seguro", "Nada"]
+  e: "Fuera del rango de los datos no es de fiar."
+  ref: "4-representar-datos-y-rectas-de-regresión"
+- q: "Al unir dos tablas aparecen más filas de las esperadas. ¿Qué pasa?"
+  o: ["La clave está repetida en una de ellas", "Es normal siempre", "Falta memoria", "Hay nulos"]
+  e: "Comprueba con `validate`."
+  ref: "5-integrar-y-limpiar-fuentes"
+- q: "¿Cuál es el último paso del KDD?"
+  o: ["Interpretar y usar lo descubierto", "Limpiar", "Seleccionar", "Transformar"]
+  e: "Un patrón que nadie entiende no sirve."
+  ref: "6-el-proceso-kdd"
+- q: "Predecir el precio de un abono es…"
+  o: ["regresión", "clasificación", "agrupamiento", "limpieza"]
+  e: "Es un número."
+  ref: "7-clasificación-y-regresión"
+- q: "En un grafo de viajes, ¿qué es un nodo?"
+  o: ["Una estación", "Un viaje", "Un minuto", "Una fila"]
+  e: "Los viajes son las aristas, con peso."
+  ref: "8-texto-y-redes-sociales"
+parejas:
+- ["`axis=0`", "Opera por columnas"]
+- ["`axis=1`", "Opera por filas"]
+- ["Difusión", "Combina formas distintas"]
+- ["`merge`", "Une tablas"]
+- ["`groupby`", "Agrupa y resume"]
+- ["networkx", "Trabaja con grafos"]
+caza:
+  titulo: "Cuaderno con pandas y tres fallos"
+  lineas:
+  - ["import numpy as np, pandas as pd"]
+  - ["ocup = np.random.default_rng(0).integers(0, 20, (40, 24))"]
+  - ["media_estacion = ocup.mean(axis=0)", "axis=0 da 24 medias, una por hora. Por estación es axis=1."]
+  - ["v = pd.read_csv(\"viajes.csv\", parse_dates=[\"inicio\"])"]
+  - ["e = pd.read_csv(\"estaciones.csv\")"]
+  - ["t = v.merge(e, how=\"inner\", validate=\"one_to_one\")", "Muchos viajes salen de una estación: es many_to_one."]
+  - ["por_barrio = t.groupby(\"barrio\")[\"minutos\"].median()"]
+  - ["t[t[\"barrio\"] == \"Centro\"][\"minutos\"] = 0", "Modifica una copia. Se usa t.loc[condición, \"minutos\"]."]
+  - ["por_barrio.sort_values().plot.barh()"]
