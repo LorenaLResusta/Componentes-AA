@@ -148,6 +148,8 @@ def exceso(bicis: int, capacidad: int, objetivo: float = 0.5) -> int:
 - Los **ejemplos** con `>>>` son también pruebas: `pytest --doctest-modules` los ejecuta y comprueba que el resultado coincide, así que la documentación no se queda desfasada sin que nadie lo note.
 - Se documenta lo **público**; lo interno (`_auxiliar`) basta con un comentario si no es evidente.
 
+{{< ilustra id="ud06-docstring" alt="Una función con su docstring. Dice qué hace en una línea, qué recibe cada parámetro y qué devuelve. Con eso se generan la ayuda y la web de documentación." pie="Qué hace, qué recibe y qué devuelve." >}}
+
 {{< practicas "6.4" >}}
 
 ## 5. Generación automática

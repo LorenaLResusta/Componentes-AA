@@ -265,6 +265,8 @@ uv publish --publish-url https://test.pypi.org/legacy/   # primero en TestPyPI
 
 El fichero **wheel** (`.whl`) es el que se instala; también se puede adjuntar a una *release* de GitHub o instalar desde el repositorio con `uv add git+https://…@v0.2.0`. Un **CHANGELOG.md** resume qué cambia en cada versión, y la etiqueta de Git deja marcado exactamente qué código corresponde a cada número.
 
+{{< ilustra id="ud08-semver" alt="La versión 2.4.1 por partes. 2 es la mayor: sube si algo deja de ser compatible. 4 es la menor: sube si se añade algo. 1 es el parche: sube si solo se arreglan fallos." pie="Qué número sube según el cambio." >}}
+
 {{< practicas "3.8" >}}
 
 ## Autoevaluación

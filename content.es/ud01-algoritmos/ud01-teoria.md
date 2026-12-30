@@ -123,6 +123,8 @@ grafo = {
 }
 ```
 
+{{< ilustra id="ud01-estructuras" alt="Tres estructuras y cuándo usarlas. Lista: elementos en orden, se busca por posición. Diccionario: se busca por nombre. Conjunto: sin repetidos, para saber si algo está." pie="¿Cómo lo vas a buscar? Eso decide la estructura." >}}
+
 {{< practicas "1.4" >}}
 
 ## 5. Estrategias: búsqueda y heurísticas

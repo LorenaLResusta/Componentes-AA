@@ -95,6 +95,8 @@ pasos:
     cambiar: {m: "Resultado sin bucles"}
 {{< /animacion >}}
 
+{{< ilustra id="ud04-difusion" alt="Difusión de NumPy: a una tabla de 2 filas por 3 columnas se le suma una fila de 3. NumPy repite la fila en cada fila de la tabla y suma sin bucles." pie="La fila se repite en todas las filas de la tabla." >}}
+
 {{< practicas "4.2" >}}
 
 ## 3. pandas: Series y DataFrames
@@ -188,6 +190,8 @@ integrado = (ocupacion
 
 El parámetro `validate` hace que pandas lance un error si la unión no es del tipo esperado (por ejemplo, si hay duplicados que multiplicarían filas sin avisar). Tras cada unión, **comprueba** el número de filas.
 
+{{< ilustra id="ud04-integrar" alt="Dos tablas se unen por la estación. Viajes tiene Puerto, Norte y Sur; estaciones tiene Puerto, Norte y Centro. Con un cruce por la izquierda, Sur se queda sin barrio, con un hueco." pie="Lo que no encuentra pareja queda como NaN: hay que mirarlo." >}}
+
 > [!TIP]
 > **Cuenta las filas antes y después de cada unión.** Si han crecido sin esperarlo, la clave está repetida.
 
@@ -248,6 +252,8 @@ print(export_text(arbol, feature_names=list(X.columns)))   # las reglas, en text
 ```
 
 Siempre se evalúa con datos que el modelo no ha visto (partición de entrenamiento y prueba) y se compara con una referencia sencilla. El diseño y la evaluación a fondo los viste en [Diseño y evaluación de modelos](https://lorenalresusta.github.io/Modelos-AA/); aquí lo importante es **integrarlos en componentes**.
+
+{{< ilustra id="ud05-clasificar-predecir" alt="Regresión: predecir un número, la recta que pasa entre los puntos. Clasificación: predecir una clase, la línea que separa dos grupos." pie="¿La respuesta es un número o una categoría?" >}}
 
 {{< practicas "4.7" >}}
 
