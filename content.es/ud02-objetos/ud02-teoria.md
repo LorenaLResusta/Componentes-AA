@@ -71,6 +71,8 @@ classDiagram
 
 Los símbolos: `+` público, `-` privado; la flecha con triángulo es **herencia**; el rombo relleno es **composición** (la red contiene sus estaciones); la línea discontinua es **dependencia** (usa o crea).
 
+{{< ilustra id="ud02-clase-objeto" alt="La clase Estación es el molde: dice que tendrá nombre y bicis y que sabe prestar. Los objetos son estaciones concretas: Puerto con 12 bicis y Norte con 7." pie="La clase es el molde; cada objeto tiene sus propios datos." >}}
+
 {{< practicas "2.1" >}}
 
 ## 2. Atributos, métodos y constructores
@@ -357,6 +359,8 @@ Buenas prácticas:
 
 > [!WARNING]
 > **Error típico:** `except: pass`. El programa sigue como si nada con datos malos. Captura solo el error que sabes tratar.
+
+{{< ilustra id="ud02-excepcion" alt="La función leer falla y lanza una excepción. La función del medio no la captura y la deja pasar. La de arriba la captura con except, avisa y sigue. Si nadie la captura, el programa se para." pie="La excepción sube de función en función hasta que alguien la captura." >}}
 
 {{< practicas "2.6" >}}
 

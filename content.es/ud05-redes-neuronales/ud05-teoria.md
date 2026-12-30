@@ -42,6 +42,8 @@ Una **{{< g "neurona" "neurona artificial" >}}** recibe un vector de entradas **
 
 Sin activación no lineal, apilar capas no sirve de nada: una combinación lineal de combinaciones lineales sigue siendo lineal. La no linealidad es lo que da a las redes su capacidad.
 
+{{< ilustra id="ud05-neurona" alt="Una neurona artificial: cada entrada se multiplica por su peso, se suman todas con el sesgo y el resultado pasa por una función de activación. Uno por 0,5 más dos por 0,3 menos 0,1 da 1." pie="1 × 0,5 + 2 × 0,3 − 0,1 = 1, y ReLU lo deja en 1." >}}
+
 {{< practicas "5.1" >}}
 
 ## 2. El perceptrón y los problemas no separables
@@ -82,6 +84,8 @@ Perceptron(2).entrenar(X, np.array([0, 1, 1, 0])).predecir(X)   # XOR: nunca aci
 ```
 
 El perceptrón dibuja una **recta** que separa las dos clases, y el teorema de convergencia garantiza que la encuentra si existe. Con AND existe; con **XOR** no: los puntos (0,1) y (1,0) están en diagonal frente a (0,0) y (1,1), y ninguna recta los separa. Un problema así **no es {{< g "separable" "linealmente separable" >}}**, y la mayoría de los problemas reales tampoco lo son.
+
+{{< ilustra id="ud05-xor" alt="A la izquierda, la función O: una sola recta separa los puntos de 1 del punto de 0. A la derecha, XOR: los unos están en dos esquinas opuestas y ninguna recta los separa." pie="Con XOR ninguna recta sirve: hace falta otra capa." >}}
 
 {{< practicas "5.2" >}}
 
@@ -163,6 +167,8 @@ torch.sigmoid(red(X)).round()                    # tensor([[0.], [1.], [1.], [0.
 
 Esos **cinco pasos** son el bucle de entrenamiento de cualquier red, desde este XOR hasta un modelo de lenguaje. Con datos reales se añaden los **lotes** (`DataLoader`), la separación en entrenamiento y validación, y la **parada temprana** cuando la pérdida de validación deja de bajar.
 
+{{< ilustra id="ud05-descenso" alt="Descenso del gradiente: el error es un valle y la red está en una ladera. En cada paso baja un poco hacia el fondo. Si los pasos son demasiado grandes, salta de un lado a otro." pie="Cada paso baja un poco; con pasos demasiado grandes no llega." >}}
+
 > [!TIP]
 > **Prueba con diez ejemplos.** Una red sana los memoriza en segundos. Si no puede, el fallo está en el código, no en los datos.
 
@@ -238,6 +244,8 @@ class Autocodificador(nn.Module):
 ```
 
 Usos: **reducir la dimensión** (el código de 3 números resume las 24 horas de ocupación de una estación-día), **detectar anomalías** (un día que se reconstruye mal es un día raro: ¿un sensor averiado? ¿un evento?) y **eliminar ruido**. Es la versión no lineal del PCA que viste en Modelos.
+
+{{< ilustra id="ud05-autocodificador" alt="Autocodificador: entran 8 números, se estrechan a 2 en el centro y se reconstruyen los 8. Si la copia sale parecida, esos 2 números resumen bien los datos." pie="Si con 2 números se reconstruyen los 8, esos 2 son un buen resumen." >}}
 
 {{< practicas "5.6" >}}
 
